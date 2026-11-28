@@ -1,7 +1,7 @@
 {
-  "phase": "fix",
-  "sprint": 10,
-  "last_run": "2026-11-27",
+  "phase": "qa",
+  "sprint": 11,
+  "last_run": "2026-11-28",
   "qa_rounds": 2,
   "gate": null,
   "notes": "",
@@ -53,6 +53,12 @@
       "date": "2026-11-27",
       "phase": "fix",
       "result": "❌ 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is"
+    },
+    {
+      "sprint": 11,
+      "date": "2026-11-28",
+      "phase": "fix",
+      "result": "كتب 10 ملف"
     }
   ]
 }
