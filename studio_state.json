@@ -1,8 +1,8 @@
 {
-  "phase": "qa",
-  "sprint": 15,
-  "last_run": "2026-12-03",
-  "qa_rounds": 2,
+  "phase": "release",
+  "sprint": 16,
+  "last_run": "2026-12-04",
+  "qa_rounds": 3,
   "gate": null,
   "notes": "",
   "history": [
@@ -83,6 +83,12 @@
       "date": "2026-12-03",
       "phase": "qa",
       "result": "❌ 404 {\"error\":{\"message\":\"This model is unavailable for free. The paid version is"
+    },
+    {
+      "sprint": 16,
+      "date": "2026-12-04",
+      "phase": "qa",
+      "result": "**إقرار الفحص:** تم إجراء هذه المراجعة كتدقيق وفحص كودي صارم (جولة 3)"
     }
   ]
 }
